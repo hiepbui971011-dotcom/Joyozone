@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joyozone studio</title>
+<meta name="claude:search" content="Home page of Joyozone, a small creative studio making music videos, Asian folklore stories and a mobile game. A bright sky-blue and sunny poster-style site with the colourful Joyozone logo (smiling sun, Earth and moon in an ozone ring), a section explaining the name (joy plus the ozone layer that protects the Earth), three product cards, a watch-and-play list and links to each channel and the game's privacy policy. Also called studio website, landing page, portfolio.">
+<meta name="description" content="Joyozone is a small creative studio from Vietnam making music, Asian folklore stories and games.">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon_32.png">
+<link rel="apple-touch-icon" href="img/favicon_192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Be+Vietnam+Pro:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sun:#ffc531;--deep:light-dark(#1d1308,#140d05);--ink:light-dark(#1d1308,#f7efe3);--bg:light-dark(#fffaf0,#1d1308);--card:light-dark(#ffffff,#2a1d0e);--line:light-dark(#efe2c8,#3d2b16);--coral:#ff5a36;--muted:light-dark(#6b5a44,#c9b89f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.05;margin:0}
+nav{position:sticky;top:0;z-index:5;background:#ffffff;color:#0b3d6e;box-shadow:0 1px 0 #d8ecfa;padding:10px max(5vw,16px);display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+nav .logo{display:flex;align-items:center;gap:10px;font:800 26px/1 "Baloo 2",sans-serif;text-decoration:none}
+nav .links{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+nav .links a,#lang{font-weight:600;text-decoration:none;padding:10px 12px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center}
+nav .links a:hover{background:#e8f6ff}
+#lang{border:2px solid #0b3d6e;background:transparent;color:#0b3d6e;font:600 15px "Be Vietnam Pro",sans-serif;cursor:pointer}
+#lang:focus-visible,a:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.hero{background:linear-gradient(180deg,#e8f6ff,#fff6d6);color:#0b3d6e}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,72px)}
+.hero p{font-size:18px;max-width:34em;margin:18px 0 26px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:14px;background:#1287e8;color:#ffffff;font-weight:600;text-decoration:none}
+.hero-logo{width:100%;height:auto}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero-logo{max-width:520px;margin:0 auto}}
+h2{font-size:clamp(32px,4vw,48px);margin-bottom:10px}
+.lead{color:var(--muted);max-width:40em;margin:0 0 32px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.card .pic{aspect-ratio:16/9;display:grid;place-items:center;overflow:hidden}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:28px}
+.card .tag{font-size:14px;font-weight:600;color:var(--coral)}
+.card p{margin:0;color:var(--muted)}
+.card .go{margin-top:auto;padding-top:12px;display:flex;gap:14px;flex-wrap:wrap}
+.card .go a{font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.music{background:linear-gradient(135deg,#ff7a45,#ff3d6e)}
+.banyan{background:#0f1a1d}
+.banyan img{width:62%;height:auto;object-fit:contain}
+.name{background:light-dark(#dff3ff,#10283a)}
+.name .big{font-size:clamp(18px,2vw,22px);max-width:46em;margin:0}
+.name b{color:light-dark(#1f6fb5,#7fd3ff)}
+.how{background:var(--deep);color:#f7efe3}
+.how .lead{color:#c9b89f}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+@media(max-width:900px){.steps{grid-template-columns:1fr}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+.steps div{border-top:4px solid var(--sun);padding-top:12px}
+.steps b{display:block;font:800 22px "Baloo 2",sans-serif;color:var(--sun)}
+.steps span{color:#e3d6c2;font-size:15px}
+.steps>div>a,.steps .soon{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-weight:600;color:#ffc531}
+.steps>div>span:first-of-type{display:block}
+footer{background:var(--deep);color:#c9b89f;border-top:1px solid #3d2b16;font-size:15px}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between}
+footer a{color:#ffc531}
+html[lang=en] .vi,html[lang=vi] .en{display:none}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="#top"><img src="img/icon.png" width="40" height="40" alt="">Joyozone</a>
+  <div class="links">
+    <a href="#name"><span class="en">Our name</span><span class="vi">Tên gọi</span></a>
+    <a href="#work"><span class="en">Our work</span><span class="vi">Sản phẩm</span></a>
+    <a href="#next"><span class="en">Watch and play</span><span class="vi">Xem và chơi</span></a>
+    <a href="wukong-legend/privacy.html"><span class="en">Privacy</span><span class="vi">Quyền riêng tư</span></a>
+  </div>
+  <button id="lang" type="button" aria-label="Switch language">Tiếng Việt</button>
+</nav>
+
+<header class="hero band" id="top">
+  <div class="wrap">
+    <div>
+      <h1><span class="en">Stories, songs and games that bring joy</span><span class="vi">Truyện, nhạc và game mang lại niềm vui</span></h1>
+      <p><span class="en">Joyozone is a small creative studio from Vietnam. We make music videos, Asian folklore stories and mobile games, for audiences at home and around the world.</span><span class="vi">Joyozone là một studio sáng tạo nhỏ đến từ Việt Nam. Chúng mình làm MV âm nhạc, truyện dân gian châu Á và game di động, cho khán giả trong nước và khắp thế giới.</span></p>
+      <a class="btn" href="#work"><span class="en">See our work</span><span class="vi">Xem sản phẩm</span></a>
+    </div>
+    <img class="hero-logo" src="img/logo.png" alt="Joyozone logo: the letters with a smiling sun, Earth and moon inside a blue ozone ring, and a green leaf">
+  </div>
+</header>
+
+<section class="band name" id="name">
+  <div class="wrap">
+    <h2><span class="en">Why “Joyozone”</span><span class="vi">Vì sao tên là “Joyozone”</span></h2>
+    <p class="big"><span class="en"><b>Joy</b> is happiness. <b>Ozone</b> is the ozone layer, the thin shield in the sky that quietly protects the Earth. Joyozone means the joy of protecting our world: we want every song, story and game to leave people a little happier, and to care for the place we all share.</span><span class="vi"><b>Joy</b> là niềm vui. <b>Ozone</b> là tầng ozone, lớp khiên mỏng trên bầu trời âm thầm che chở Trái Đất. Joyozone là niềm vui khi được bảo vệ thế giới: chúng mình muốn mỗi bài hát, câu chuyện và trò chơi đều để lại cho mọi người thêm một chút niềm vui, và biết trân trọng ngôi nhà chung của tất cả chúng ta.</span></p>
+  </div>
+</section>
+
+<section class="band" id="work">
+  <div class="wrap">
+    <h2><span class="en">Our work</span><span class="vi">Sản phẩm của chúng mình</span></h2>
+    <p class="lead"><span class="en">Three things we make today. More (films, books and apps) will come once these run well.</span><span class="vi">Ba sản phẩm hiện có. Phim, sách và ứng dụng sẽ đến khi ba mảng này chạy đều.</span></p>
+    <div class="grid">
+      <article class="card">
+        <div class="pic music"><svg viewBox="0 0 160 160" width="46%" aria-hidden="true"><circle cx="80" cy="80" r="70" fill="#1d1308"/><circle cx="80" cy="80" r="52" fill="none" stroke="#3a2a1a" stroke-width="3"/><circle cx="80" cy="80" r="36" fill="none" stroke="#3a2a1a" stroke-width="3"/><circle cx="80" cy="80" r="20" fill="#ffc531"/><circle cx="80" cy="80" r="4" fill="#1d1308"/></svg></div>
+        <div class="body">
+          <span class="tag"><span class="en">Music · YouTube</span><span class="vi">Âm nhạc · YouTube</span></span>
+          <h3>Thơ Cậu Bùi</h3>
+          <p><span class="en">Vietnamese songs and music videos made with AI, plus short clips.</span><span class="vi">Bài hát và MV tiếng Việt làm bằng AI, kèm các video ngắn.</span></p>
+          <div class="go"><a href="https://www.youtube.com/@thocaubui1011">YouTube ↗</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="pic banyan"><img src="img/banyan.jpg" alt="The Banyan Keeper logo: a glowing lantern in an old banyan tree"></div>
+        <div class="body">
+          <span class="tag"><span class="en">Stories · YouTube</span><span class="vi">Truyện · YouTube</span></span>
+          <h3>The Banyan Keeper</h3>
+          <p><span class="en">Asian folklore and mystery tales, told in English with a Vietnamese edition.</span><span class="vi">Truyện dân gian, huyền bí châu Á, kể bằng tiếng Anh và có bản tiếng Việt.</span></p>
+          <div class="go"><a href="https://www.youtube.com/@thebanyankeeper">YouTube ↗</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="pic"><img src="img/wukong_banner.jpg" alt="Wukong Legend game art: the Monkey King leaping with his staff above the clouds"></div>
+        <div class="body">
+          <span class="tag"><span class="en">Game · Android</span><span class="vi">Game · Android</span></span>
+          <h3>Wukong Legend: Đào Tiên Ký</h3>
+          <p><span class="en">A one-touch arcade game: help the Monkey King leap across clouds, grab magic peaches and dodge the heavenly soldiers. Coming to Google Play.</span><span class="vi">Game arcade một chạm: giúp Ngộ Không nhảy qua mây, ăn đào tiên, né thiên binh. Sắp có trên Google Play.</span></p>
+          <div class="go"><a href="wukong-legend/privacy.html"><span class="en">Privacy policy</span><span class="vi">Chính sách quyền riêng tư</span></a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band how" id="next">
+  <div class="wrap">
+    <h2><span class="en">Watch and play</span><span class="vi">Xem và chơi</span></h2>
+    <p class="lead"><span class="en">The newest things we make always land here first.</span><span class="vi">Sản phẩm mới nhất luôn có mặt ở đây trước tiên.</span></p>
+    <div class="steps">
+      <div><b>Thơ Cậu Bùi</b><span><span class="en">Our latest songs and music videos on YouTube.</span><span class="vi">Bài hát và MV mới nhất trên YouTube.</span></span><a href="https://www.youtube.com/@thocaubui1011/videos"><span class="en">Latest videos ↗</span><span class="vi">Video mới nhất ↗</span></a></div>
+      <div><b>The Banyan Keeper</b><span><span class="en">New folklore tales, in English and Vietnamese.</span><span class="vi">Truyện dân gian mới, bằng tiếng Anh và tiếng Việt.</span></span><a href="https://www.youtube.com/@thebanyankeeper/videos"><span class="en">Latest tales ↗</span><span class="vi">Truyện mới nhất ↗</span></a></div>
+      <div><b>Wukong Legend</b><span><span class="en">Our first game, made for Android.</span><span class="vi">Game đầu tay, dành cho Android.</span></span><!--GAME_LINK--><span class="soon"><span class="en">Coming to Google Play</span><span class="vi">Sắp có trên Google Play</span></span><!--/GAME_LINK--></div>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <span>© 2026 Joyozone</span>
+    <span><a href="wukong-legend/privacy.html"><span class="en">Wukong Legend privacy policy</span><span class="vi">Chính sách quyền riêng tư Wukong Legend</span></a></span>
+  </div>
+</footer>
+<script>
+{
+  const h = document.documentElement, b = document.getElementById('lang');
+  const set = l => { h.lang = l; b.textContent = l === 'en' ? 'Tiếng Việt' : 'English'; try { localStorage.setItem('jz-lang', l) } catch (e) {} };
+  let start = 'en';
+  try { start = localStorage.getItem('jz-lang') || ((navigator.language || '').startsWith('vi') ? 'vi' : 'en') } catch (e) {}
+  set(start);
+  b.addEventListener('click', () => set(h.lang === 'en' ? 'vi' : 'en'));
+}
+</script>
+</body>
+</html>
