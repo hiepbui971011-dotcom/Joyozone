@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Joyozone Studio</title>
-<meta name="claude:search" content="Home page of Joyozone Studio, a small creative studio making music videos, Asian folklore stories and a mobile game. A bright sky-blue and sunny poster-style site with the colourful Joyozone logo (smiling sun, Earth and moon in an ozone ring), a section explaining the name (joy plus the ozone layer that protects the Earth), three product cards, a watch-and-play list and links to each channel and the game's privacy policy. Also called studio website, landing page, portfolio.">
-<meta name="description" content="Joyozone Studio is a small creative studio from Vietnam making music, Asian folklore stories and games.">
+<title>JoyOzone Studio</title>
+<meta name="claude:search" content="Home page of JoyOzone Studio, a small creative studio making music videos, Asian folklore stories and a mobile game. A bright sky-blue and sunny poster-style site with the colourful JoyOzone logo (smiling sun, Earth and moon in an ozone ring), a section explaining the name (joy plus the ozone layer that protects the Earth), three product cards, a watch-and-play list and links to each channel and the game's privacy policy. Also called studio website, landing page, portfolio.">
+<meta name="description" content="JoyOzone Studio is a small creative studio from Vietnam making music, Asian folklore stories and games.">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon_32.png">
 <link rel="apple-touch-icon" href="img/favicon_192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -55,6 +55,13 @@ h2{font-size:clamp(32px,4vw,48px);margin-bottom:10px}
 .name{background:light-dark(#dff3ff,#10283a)}
 .name .big{font-size:clamp(18px,2vw,22px);max-width:46em;margin:0}
 .name b{color:light-dark(#1f6fb5,#7fd3ff)}
+.name .wrap{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:24px 48px;align-items:start}
+.name h2,.name .big{grid-column:1}
+.mark{grid-column:2;grid-row:1/span 3;width:220px;height:220px;background:#fff;border-radius:50%;padding:26px;box-shadow:0 6px 24px rgba(11,61,110,.12)}
+.symbols{grid-column:1;list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px 24px;font-size:17px}
+.symbols b{display:inline-block;min-width:1.2em}
+@media(max-width:760px){.name .wrap{grid-template-columns:1fr}.mark{grid-column:1;grid-row:auto;width:160px;height:160px;padding:18px}}
+nav .logo img{background:#fff;border-radius:50%}
 .how{background:var(--deep);color:#f7efe3}
 .how .lead{color:#c9b89f}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
@@ -73,7 +80,7 @@ html[lang=en] .vi,html[lang=vi] .en{display:none}
 </head>
 <body>
 <nav>
-  <a class="logo" href="#top"><img src="img/icon.png" width="40" height="40" alt="">Joyozone Studio</a>
+  <a class="logo" href="#top"><img src="img/icon.png" width="40" height="40" alt="">JoyOzone Studio</a>
   <div class="links">
     <a href="#name"><span class="en">Our name</span><span class="vi">Tên gọi</span></a>
     <a href="#work"><span class="en">Our work</span><span class="vi">Sản phẩm</span></a>
@@ -87,17 +94,26 @@ html[lang=en] .vi,html[lang=vi] .en{display:none}
   <div class="wrap">
     <div>
       <h1><span class="en">Stories, songs and games that bring joy</span><span class="vi">Truyện, nhạc và game mang lại niềm vui</span></h1>
-      <p><span class="en">Joyozone Studio is a small creative studio from Vietnam. We make music videos, Asian folklore stories and mobile games, for audiences at home and around the world.</span><span class="vi">Joyozone Studio là một studio sáng tạo nhỏ đến từ Việt Nam. Chúng mình làm MV âm nhạc, truyện dân gian châu Á và game di động, cho khán giả trong nước và khắp thế giới.</span></p>
+      <p><span class="en">JoyOzone Studio is a small creative studio from Vietnam. We make music videos, Asian folklore stories and mobile games, for audiences at home and around the world.</span><span class="vi">JoyOzone Studio là một studio sáng tạo nhỏ đến từ Việt Nam. Chúng mình làm MV âm nhạc, truyện dân gian châu Á và game di động, cho khán giả trong nước và khắp thế giới.</span></p>
       <a class="btn" href="#work"><span class="en">See our work</span><span class="vi">Xem sản phẩm</span></a>
     </div>
-    <img class="hero-logo" src="img/logo.png" alt="Joyozone Studio logo: glossy letters with a smiling sun, Earth and moon, a blue and green ozone ring, a green leaf and the word studio">
+    <img class="hero-logo" src="img/logo.png" alt="JoyOzone Studio banner logo: glossy letters with a smiling sun, Earth and moon, a blue and green ozone ring, a green leaf and the word studio">
   </div>
 </header>
 
 <section class="band name" id="name">
   <div class="wrap">
-    <h2><span class="en">Why “Joyozone”</span><span class="vi">Vì sao tên là “Joyozone”</span></h2>
-    <p class="big"><span class="en"><b>Joy</b> is happiness. <b>Ozone</b> is the ozone layer, the thin shield in the sky that quietly protects the Earth. Joyozone means the joy of protecting our world: we want every song, story and game to leave people a little happier, and to care for the place we all share.</span><span class="vi"><b>Joy</b> là niềm vui. <b>Ozone</b> là tầng ozone, lớp khiên mỏng trên bầu trời âm thầm che chở Trái Đất. Joyozone là niềm vui khi được bảo vệ thế giới: chúng mình muốn mỗi bài hát, câu chuyện và trò chơi đều để lại cho mọi người thêm một chút niềm vui, và biết trân trọng ngôi nhà chung của tất cả chúng ta.</span></p>
+    <h2><span class="en">Why “JoyOzone”</span><span class="vi">Vì sao tên là “JoyOzone”</span></h2>
+    <p class="big"><span class="en"><b>Joy</b> is happiness. <b>Ozone</b> is the ozone layer, the thin shield in the sky that quietly protects the Earth. JoyOzone means the joy of protecting our world: we want every song, story and game to leave people a little happier, and to care for the place we all share.</span><span class="vi"><b>Joy</b> là niềm vui. <b>Ozone</b> là tầng ozone, lớp khiên mỏng trên bầu trời âm thầm che chở Trái Đất. JoyOzone là niềm vui khi được bảo vệ thế giới: chúng mình muốn mỗi bài hát, câu chuyện và trò chơi đều để lại cho mọi người thêm một chút niềm vui, và biết trân trọng ngôi nhà chung của tất cả chúng ta.</span></p>
+    <img class="mark" src="img/mark.png" width="220" height="220" alt="JoyOzone symbol: a black circle holding a J shaped like a water drop and a leaf, with a swallow wing">
+    <ul class="symbols">
+      <li><b>J</b> <span class="en">Joy</span><span class="vi">Niềm vui</span></li>
+      <li><b>O</b> <span class="en">The Earth</span><span class="vi">Trái Đất</span></li>
+      <li><b>3</b> <span class="en">The ozone layer that protects life</span><span class="vi">Tầng ozone bảo vệ sự sống</span></li>
+      <li><b>💧</b> <span class="en">Water drop: purity</span><span class="vi">Giọt nước: sự tinh khiết</span></li>
+      <li><b>🍃</b> <span class="en">Leaf: nature and sustainable growth</span><span class="vi">Chiếc lá: thiên nhiên và phát triển bền vững</span></li>
+      <li><b>🕊</b> <span class="en">Swallow wing: freedom and big dreams</span><span class="vi">Cánh én: tự do và khát vọng vươn xa</span></li>
+    </ul>
   </div>
 </section>
 
@@ -151,7 +167,7 @@ html[lang=en] .vi,html[lang=vi] .en{display:none}
 
 <footer class="band">
   <div class="wrap">
-    <span>© 2026 Joyozone Studio</span>
+    <span>© 2026 JoyOzone Studio</span>
     <span><a href="wukong-legend/privacy.html"><span class="en">Wukong Legend privacy policy</span><span class="vi">Chính sách quyền riêng tư Wukong Legend</span></a></span>
   </div>
 </footer>
