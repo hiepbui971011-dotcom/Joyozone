@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>JoyOzone Studio</title>
-<meta name="claude:search" content="Home page of JoyOzone Studio, a small creative studio making music videos, Asian folklore stories and a mobile game. A bright sky-blue and sunny poster-style site with the colourful JoyOzone logo (smiling sun, Earth and moon in an ozone ring), a section explaining the name (joy plus the ozone layer that protects the Earth), three product cards, a watch-and-play list and links to each channel and the game's privacy policy. Also called studio website, landing page, portfolio.">
-<meta name="description" content="JoyOzone Studio is a small creative studio from Vietnam making music, Asian folklore stories and games.">
+<meta name="claude:search" content="Home page of JoyOzone Studio, a Vietnamese creative studio making music, folklore, original English animation, lifestyle videos and mobile games. A bright sky-blue and sunny poster-style site with the colourful JoyOzone logo (smiling sun, Earth and moon in an ozone ring), a section explaining the name (joy plus the ozone layer that protects the Earth), five channel cards and an Android game card, a watch-and-play list and links to each channel and the game's privacy policy. Also called studio website, landing page, portfolio.">
+<meta name="description" content="JoyOzone Studio is an independent Vietnamese creative studio making music, folklore, animation, lifestyle videos and games.">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon_32.png">
 <link rel="apple-touch-icon" href="img/favicon_192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,7 +39,8 @@ nav .links a:hover{background:#e8f6ff}
 h2{font-size:clamp(32px,4vw,48px);margin-bottom:10px}
 .lead{color:var(--muted);max-width:40em;margin:0 0 32px}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-@media(max-width:900px){.grid{grid-template-columns:1fr}}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.grid{grid-template-columns:1fr}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
 .card .pic{aspect-ratio:16/9;display:grid;place-items:center;overflow:hidden}
 .card .pic img{width:100%;height:100%;object-fit:cover}
@@ -50,6 +51,9 @@ h2{font-size:clamp(32px,4vw,48px);margin-bottom:10px}
 .card .go{margin-top:auto;padding-top:12px;display:flex;gap:14px;flex-wrap:wrap}
 .card .go a{font-weight:600;min-height:44px;display:inline-flex;align-items:center}
 .music{background:linear-gradient(135deg,#ff7a45,#ff3d6e)}
+.oddly{background:#16233c}
+.card .pic.oddly img{object-position:center}
+.card .go .btn{padding:0 14px;background:#0b69bf}
 .banyan{background:#0f1a1d}
 .banyan img{width:62%;height:auto;object-fit:contain}
 .name{background:light-dark(#dff3ff,#10283a)}
@@ -70,7 +74,7 @@ nav .logo img{background:#fff;border-radius:50%}
 .steps div{border-top:4px solid var(--sun);padding-top:12px}
 .steps b{display:block;font:800 22px "Baloo 2",sans-serif;color:var(--sun)}
 .steps span{color:#e3d6c2;font-size:15px}
-.steps>div>a,.steps .soon{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-weight:600;color:#ffc531}
+.steps>div>a{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-weight:600;color:#ffc531}
 .steps>div>span:first-of-type{display:block}
 footer{background:var(--deep);color:#c9b89f;border-top:1px solid #3d2b16;font-size:15px}
 footer .wrap{display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between}
@@ -94,7 +98,7 @@ html[lang=en] .vi,html[lang=vi] .en{display:none}
   <div class="wrap">
     <div>
       <h1><span class="en">Stories, songs and games that bring joy</span><span class="vi">Truyện, nhạc và game mang lại niềm vui</span></h1>
-      <p><span class="en">JoyOzone Studio is a small creative studio from Vietnam. We make music videos, Asian folklore stories and mobile games, for audiences at home and around the world.</span><span class="vi">JoyOzone Studio là một studio sáng tạo nhỏ đến từ Việt Nam. Chúng mình làm MV âm nhạc, truyện dân gian châu Á và game di động, cho khán giả trong nước và khắp thế giới.</span></p>
+      <p><span class="en">JoyOzone Studio is a small creative studio from Vietnam. We make music videos, Asian folklore, animated stories, lifestyle videos and mobile games for audiences at home and around the world.</span><span class="vi">JoyOzone Studio là một studio sáng tạo nhỏ đến từ Việt Nam. Chúng mình làm MV âm nhạc, truyện dân gian châu Á, truyện hoạt hình, video đời sống và game di động cho khán giả trong nước và khắp thế giới.</span></p>
       <a class="btn" href="#work"><span class="en">See our work</span><span class="vi">Xem sản phẩm</span></a>
     </div>
     <img class="hero-logo" src="img/logo.png" alt="JoyOzone Studio banner logo: glossy letters with a smiling sun, Earth and moon, a blue and green ozone ring, a green leaf and the word studio">
@@ -128,7 +132,7 @@ html[lang=en] .vi,html[lang=vi] .en{display:none}
           <span class="tag"><span class="en">Music · YouTube</span><span class="vi">Âm nhạc · YouTube</span></span>
           <h3>Thơ Cậu Bùi</h3>
           <p><span class="en">Vietnamese songs and music videos made with AI, plus short clips.</span><span class="vi">Bài hát và MV tiếng Việt làm bằng AI, kèm các video ngắn.</span></p>
-          <div class="go"><a href="https://www.youtube.com/@thocaubui">YouTube ↗</a></div>
+          <div class="go"><a href="https://www.youtube.com/@thocaubui">YouTube ↗</a><a href="https://www.facebook.com/thocaubui">Facebook ↗</a><a href="https://www.tiktok.com/@thocaubuii">TikTok ↗</a><a href="https://www.instagram.com/thocaubui/">Instagram ↗</a></div>
         </div>
       </article>
       <article class="card">
@@ -137,7 +141,7 @@ html[lang=en] .vi,html[lang=vi] .en{display:none}
           <span class="tag"><span class="en">Stories · YouTube</span><span class="vi">Truyện · YouTube</span></span>
           <h3>The Banyan Keeper</h3>
           <p><span class="en">Vietnamese folk tales and legends told as bedtime stories for grown-ups (Người Gác Cây Đa), with English shorts.</span><span class="vi">Người Gác Cây Đa: truyện dân gian, huyền bí Việt Nam kể thành truyện cho người lớn, kèm Shorts tiếng Anh.</span></p>
-          <div class="go"><a href="https://www.youtube.com/@thebanyankeeper">YouTube ↗</a></div>
+          <div class="go"><a href="https://www.youtube.com/@thebanyankeeper">YouTube ↗</a><a href="https://www.facebook.com/nguoigaccayda">Facebook ↗</a><a href="https://www.tiktok.com/@thebanyankeeper">TikTok ↗</a><a href="https://www.instagram.com/nguoigaccayda">Instagram ↗</a></div>
         </div>
       </article>
       <article class="card">
@@ -146,7 +150,7 @@ html[lang=en] .vi,html[lang=vi] .en{display:none}
           <span class="tag"><span class="en">Fashion · Video</span><span class="vi">Thời trang · Video</span></span>
           <h3>JoyOzone Fashion</h3>
           <p><span class="en">Easy tips on choosing and styling clothes for every season and occasion, especially for kids.</span><span class="vi">Mẹo chọn và phối đồ theo thời tiết, dịp lễ cho cả nhà, nhất là các bé.</span></p>
-          <div class="go"><a href="https://www.youtube.com/@JoyOzoneFashion">YouTube ↗</a> · <a href="https://www.tiktok.com/@soctun.quanaotreem">TikTok ↗</a> · <a href="https://www.instagram.com/joyozonefashion">Instagram ↗</a></div>
+          <div class="go"><a href="https://www.youtube.com/@JoyOzoneFashion">YouTube ↗</a><a href="https://www.facebook.com/joyozonefashion">Facebook ↗</a><a href="https://www.tiktok.com/@soctun.quanaotreem">TikTok ↗</a><a href="https://www.instagram.com/joyozonefashion">Instagram ↗</a></div>
         </div>
       </article>
       <article class="card">
@@ -155,7 +159,16 @@ html[lang=en] .vi,html[lang=vi] .en{display:none}
           <span class="tag"><span class="en">Food · Video</span><span class="vi">Ẩm thực · Video</span></span>
           <h3>JoyOzone Food</h3>
           <p><span class="en">One local dish a day: specialties from the North, Centre and South of Vietnam and how to pick them.</span><span class="vi">Mỗi ngày một món quê: đặc sản ba miền, chuyện làng nghề và mẹo chọn quà Tết, quà biếu.</span></p>
-          <div class="go"><a href="https://www.youtube.com/@JoyOzoneFood">YouTube ↗</a> · <a href="https://www.tiktok.com/@hbui1011">TikTok ↗</a> · <a href="https://www.instagram.com/joyozonefood">Instagram ↗</a></div>
+          <div class="go"><a href="https://www.youtube.com/@JoyOzoneFood">YouTube ↗</a><a href="https://www.facebook.com/joyozonefood">Facebook ↗</a><a href="https://www.tiktok.com/@joyozonefood">TikTok ↗</a><a href="https://www.instagram.com/joyozonefood">Instagram ↗</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="pic oddly"><img src="img/oddly_next_door.jpg" alt="Oddly Next Door channel banner" loading="lazy"></div>
+        <div class="body">
+          <span class="tag"><span class="en">Animation · YouTube</span><span class="vi">Hoạt hình · YouTube</span></span>
+          <h3>Oddly Next Door</h3>
+          <p><span class="en">Ordinary street. Impossible days. Original English-language animated stories where one impossible rule changes life on the block.</span><span class="vi">Một khu phố bình thường, những ngày không tưởng. Truyện hoạt hình gốc bằng tiếng Anh, nơi mỗi quy luật kỳ lạ làm đảo lộn cuộc sống của cả khu phố.</span></p>
+          <div class="go"><a href="https://www.youtube.com/channel/UCu9GwbO6mhrkJenjQ9J4q_w">YouTube ↗</a><a href="https://www.facebook.com/OddlyNextDoor/">Facebook ↗</a><a href="https://www.tiktok.com/@hbui1011">TikTok ↗</a><a href="https://www.instagram.com/oddlynextdoor/">Instagram ↗</a></div>
         </div>
       </article>
       <article class="card">
@@ -163,8 +176,8 @@ html[lang=en] .vi,html[lang=vi] .en{display:none}
         <div class="body">
           <span class="tag"><span class="en">Game · Android</span><span class="vi">Game · Android</span></span>
           <h3>Wukong Legend: Đào Tiên Ký</h3>
-          <p><span class="en">A one-touch arcade game: help the Monkey King leap across clouds, grab magic peaches and dodge the heavenly soldiers. Coming to Google Play.</span><span class="vi">Game arcade một chạm: giúp Ngộ Không nhảy qua mây, ăn đào tiên, né thiên binh. Sắp có trên Google Play.</span></p>
-          <div class="go"><a href="wukong-legend/privacy.html"><span class="en">Privacy policy</span><span class="vi">Chính sách quyền riêng tư</span></a></div>
+          <p><span class="en">A one-touch arcade game: help the Monkey King leap across clouds, grab magic peaches and dodge the heavenly soldiers. Now available on Google Play.</span><span class="vi">Game arcade một chạm: giúp Ngộ Không nhảy qua mây, ăn đào tiên, né thiên binh. Đã phát hành trên Google Play.</span></p>
+          <div class="go"><a class="btn" href="https://play.google.com/store/apps/details?id=com.wukong.legend"><span class="en">Get it on Google Play ↗</span><span class="vi">Cài đặt trên Google Play ↗</span></a><a href="wukong-legend/privacy.html"><span class="en">Privacy policy</span><span class="vi">Chính sách quyền riêng tư</span></a></div>
         </div>
       </article>
     </div>
@@ -178,7 +191,10 @@ html[lang=en] .vi,html[lang=vi] .en{display:none}
     <div class="steps">
       <div><b>Thơ Cậu Bùi</b><span><span class="en">Our latest songs and music videos on YouTube.</span><span class="vi">Bài hát và MV mới nhất trên YouTube.</span></span><a href="https://www.youtube.com/@thocaubui/videos"><span class="en">Latest videos ↗</span><span class="vi">Video mới nhất ↗</span></a></div>
       <div><b>The Banyan Keeper</b><span><span class="en">New folklore tales, in English and Vietnamese.</span><span class="vi">Truyện dân gian mới, bằng tiếng Anh và tiếng Việt.</span></span><a href="https://www.youtube.com/@thebanyankeeper/videos"><span class="en">Latest tales ↗</span><span class="vi">Truyện mới nhất ↗</span></a></div>
-      <div><b>Wukong Legend</b><span><span class="en">Our first game, made for Android.</span><span class="vi">Game đầu tay, dành cho Android.</span></span><!--GAME_LINK--><span class="soon"><span class="en">Coming to Google Play</span><span class="vi">Sắp có trên Google Play</span></span><!--/GAME_LINK--></div>
+      <div><b>JoyOzone Fashion</b><span><span class="en">Style and outfit ideas for the family.</span><span class="vi">Gợi ý trang phục và phối đồ cho cả nhà.</span></span><a href="https://www.youtube.com/@JoyOzoneFashion"><span class="en">Watch on YouTube ↗</span><span class="vi">Xem trên YouTube ↗</span></a></div>
+      <div><b>JoyOzone Food</b><span><span class="en">Discover specialties from all three regions of Vietnam.</span><span class="vi">Khám phá đặc sản ba miền Việt Nam.</span></span><a href="https://www.youtube.com/@JoyOzoneFood"><span class="en">Watch on YouTube ↗</span><span class="vi">Xem trên YouTube ↗</span></a></div>
+      <div><b>Oddly Next Door</b><span><span class="en">Original animated stories in English.</span><span class="vi">Truyện hoạt hình gốc bằng tiếng Anh.</span></span><a href="https://www.youtube.com/channel/UCu9GwbO6mhrkJenjQ9J4q_w"><span class="en">Visit the YouTube channel ↗</span><span class="vi">Vào kênh YouTube ↗</span></a></div>
+      <div><b>Wukong Legend</b><span><span class="en">Our first Android game, now available on Google Play.</span><span class="vi">Game Android đầu tay, đã phát hành trên Google Play.</span></span><a href="https://play.google.com/store/apps/details?id=com.wukong.legend"><span class="en">Get it on Google Play ↗</span><span class="vi">Cài đặt trên Google Play ↗</span></a></div>
     </div>
   </div>
 </section>
