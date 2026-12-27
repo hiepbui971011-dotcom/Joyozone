@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>JoyOzone Food</title>
+<meta name="description" content="Đặc sản, quà vặt có trong video. Bấm vào món để mua trên Shopee.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="JoyOzone Food">
+<meta property="og:description" content="Xem món trong video và mua trên Shopee.">
+<meta property="og:url" content="https://hiepbui971011-dotcom.github.io/Joyozone/food/">
+<meta property="og:image" content="https://hiepbui971011-dotcom.github.io/Joyozone/food/anh/D004.jpg">
+<link rel="icon" href="anh/bieu_tuong.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="trang.css">
+</head>
+<body class="food">
+<header><div class="khung hieu"><img src="anh/bieu_tuong.png" alt=""><div><h1>JoyOzone Food</h1><p>Đặc sản, quà vặt có trong video</p></div></div></header>
+<div class="tim"><div class="khung"><input id="o-tim" type="search" aria-label="Tìm theo mã món hoặc tên" placeholder="Tìm mã món hoặc tên, ví dụ D004" autocomplete="off"></div></div>
+<main class="khung">
+<p class="chao">Xin chào! Rất hân hạnh được phục vụ quý khách! Hãy chọn cho mình sản phẩm ưng ý nhé!</p>
+<div class="loc" id="loc" hidden></div>
+<ul class="ke" id="ke"></ul>
+<p class="trong" id="trong" hidden>Chưa có món nào khớp. Bạn thử gõ mã khác hoặc một phần tên món nhé.</p>
+</main>
+<footer><div class="khung">
+<nav class="kenh" aria-label="Các kênh"><a href="https://www.tiktok.com/@joyozonefood" target="_blank" rel="noopener">TikTok</a><a href="https://www.youtube.com/@JoyOzoneFood" target="_blank" rel="noopener">YouTube</a><a href="https://www.facebook.com/joyozonefood" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/joyozonefood/" target="_blank" rel="noopener">Instagram</a></nav>
+<p>Trang này chỉ trưng bày món. Bạn đặt hàng, trả tiền và đổi trả với shop ngay trên Shopee.</p>
+<p>Giá, cỡ, màu và quà tặng có thể thay đổi, bạn xem lại ở trang món trước khi đặt.</p>
+<p>Các nút mua là link tiếp thị liên kết, kênh nhận hoa hồng khi bạn mua qua link.</p>
+</div></footer>
+<dialog id="hop" aria-labelledby="hop-ten">
+<div class="hop-dau"><h2 id="hop-ten"></h2><button type="button" id="dong">Đóng</button></div>
+<div class="phim" id="phim"></div>
+<a class="nut" id="hop-mua" target="_blank" rel="sponsored noopener"></a>
+<p class="noi-khac" id="noi-khac"></p>
+</dialog>
+<script src="trang.js"></script>
+</body>
+</html>
